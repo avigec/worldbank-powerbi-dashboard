@@ -44,6 +44,3 @@ Check the Python folder under Options > Python scripting.
 Click Refresh. If memory errors appear, set parallel table loading to one.
 
 **Data source:** World Bank Open Data
-
-
-Data source: World Bank Open Data
