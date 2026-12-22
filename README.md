@@ -27,9 +27,5 @@ An interactive Power BI dashboard on economic, social, health, technology and en
 2. Run `pip install -r requirements.txt`.
 3. Open `API_Data_1.pbix`, check the Python folder under Options > Python scripting, and click Refresh.
 
-## Limitations
-- Most indicators are annual, so the data is not real-time.
-- Poverty data is sparse. Countries with only one year of data cannot show a real change.
-- Correlations in the charts do not prove cause.
 
 Data source: [World Bank Open Data](https://data.worldbank.org/)
